@@ -19,4 +19,12 @@ The app auto-updates from this repository once installed.
 - 🆕 Changelog: [tikcontrol.io/updates](https://tikcontrol.io/updates)
 - ❓ FAQ: [tikcontrol.io/faq](https://tikcontrol.io/faq)
 
+## Licence
+
+TikControl's mods are free to download, but they are **not open source**. You may use them with the TikControl app. You may not copy, change, re-upload or decompile them, use their code in another mod or app, or use them with any other app or service without written permission.
+
+The full terms are in the [TikControl Mod Licence](LICENSE). Some downloads also contain other people's work, which stays under its own licence; the licence lists the main ones.
+
+Permission requests: support@tikcontrol.io
+
 > tikcontrol.io is the official home of the TikControl app. TikControl is not affiliated with or endorsed by Twitch or TikTok.
